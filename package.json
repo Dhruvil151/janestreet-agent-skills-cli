@@ -1,0 +1,23 @@
+{
+  "name": "janestreet-agent-skills-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js utility inspired by trending dev demand (13970 stars).",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "janestreet-agent-ski": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/index.test.js"
+  },
+  "keywords": [
+    "janestreet-agent-skills-cli",
+    "node-cli",
+    "abe-plugin"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
